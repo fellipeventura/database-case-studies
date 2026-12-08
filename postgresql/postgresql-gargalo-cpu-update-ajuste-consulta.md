@@ -49,7 +49,7 @@ Os principais sintomas eram:
 - Aumento do tempo de execução sob concorrência
 - Risco de contenção de bloqueios e amplificação da carga
 
-A consulta em si era simples, que é justamente onde os problemas gostam de se esconder. Consultas simples sem o índice adequado são apenas consultas caras vestidas de forma casual.
+Mas a consulta em si era simples.
 
 ## 4. Investigação
 
@@ -191,8 +191,6 @@ Melhorias esperadas:
 ### Controlar a concorrência
 
 Caso a aplicação execute muitas atualizações idênticas em paralelo, deve-se avaliar se a concorrência pode ser limitada.
-
-O ajuste do banco ajuda, mas permitir que oito sessões ataquem a mesma tabela ao mesmo tempo continua sendo uma escolha arquitetural bastante criativa.
 
 ### Processamento em lotes
 

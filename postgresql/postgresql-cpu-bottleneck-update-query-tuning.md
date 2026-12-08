@@ -49,7 +49,7 @@ The main symptoms were:
 - Increased execution time under concurrency
 - Risk of lock contention and workload amplification
 
-The query itself was simple, which is usually where trouble hides. Simple queries without the right index are just expensive queries wearing casual clothes.
+But the query itself was simple.
 
 ## 4. Investigation
 
@@ -191,8 +191,6 @@ Expected improvement:
 ### Control concurrency
 
 If the application executes many identical updates in parallel, review whether concurrency can be limited.
-
-Database tuning helps, but letting eight sessions punch the same table at once is still a lifestyle choice.
 
 ### Batch processing
 
