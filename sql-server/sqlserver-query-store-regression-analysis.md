@@ -30,7 +30,7 @@ The environment required a structured way to answer questions such as:
 - Did the forced plan fail?
 - Should the issue be solved with an index, statistics update, query rewrite or plan forcing?
 
-Without Query Store, this type of investigation often depends on what is currently in cache, which is basically asking SQL Server what it remembers after a stressful day. Query Store gives the DBA a much better historical view.
+Without Query Store, this type of investigation often depends on what is currently in cache. That is why Query Store offers a much more reliable historical view.
 
 ## 3. Problem
 

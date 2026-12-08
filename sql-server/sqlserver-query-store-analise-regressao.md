@@ -30,7 +30,7 @@ O ambiente precisava de uma forma estruturada de responder perguntas como:
 - O forçamento de algum plano falhou?
 - O problema deve ser resolvido com índice, atualização de estatísticas, reescrita da consulta ou plano forçado?
 
-Sem o Query Store, esse tipo de investigação depende frequentemente do que ainda permanece no cache, o que equivale a perguntar ao SQL Server o que ele lembra depois de um dia estressante. O Query Store oferece uma visão histórica muito mais confiável.
+Sem o Query Store, esse tipo de investigação depende frequentemente do que ainda permanece no cache. Por isso o Query Store oferece uma visão histórica muito mais confiável.
 
 ## 3. Problema
 
