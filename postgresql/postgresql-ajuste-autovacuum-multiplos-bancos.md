@@ -41,7 +41,7 @@ Antes dos ajustes, os ambientes apresentavam sintomas como:
 
 O objetivo não era simplesmente reduzir a quantidade de execuções, mas alinhar a manutenção automática à realidade de cada carga.
 
-No PostgreSQL, menos execuções nem sempre significam melhora. Poucos autovacuums podem indicar tanto um banco saudável quanto uma manutenção chegando tarde demais, porque bancos de dados também gostam de ser mal interpretados.
+No PostgreSQL, menos execuções nem sempre significam melhora. Poucos autovacuums podem indicar tanto um banco saudável quanto uma manutenção chegando tarde demais.
 
 ## 4. Metodologia
 

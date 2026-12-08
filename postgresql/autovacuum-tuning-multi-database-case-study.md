@@ -41,7 +41,7 @@ Before the tuning effort, the analyzed environments showed symptoms such as:
 
 The goal was not simply to reduce the number of executions, but to make automatic maintenance more aligned with each workload.
 
-In PostgreSQL, fewer executions are not always better. A low number of autovacuum runs can mean either a healthy database or a maintenance process that is arriving too late, because apparently databases also enjoy being misunderstood.
+In PostgreSQL, fewer executions are not always better. A low number of autovacuum runs can mean either a healthy database or a maintenance process that is arriving too late.
 
 ## 4. Methodology
 
