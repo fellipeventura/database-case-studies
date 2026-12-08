@@ -23,7 +23,7 @@ Um ambiente PostgreSQL utilizava `postgres_fdw` para acessar tabelas de outra in
 
 Esperava-se que uma tabela estrangeira recuperasse dados de determinado banco remoto, mas a investigação mostrou que a configuração do servidor FDW apontava para um host ou serviço incorreto.
 
-Esse tipo de problema pode ser sutil, pois o nome da tabela estrangeira local pode parecer correto enquanto o servidor estrangeiro subjacente aponta para outro lugar. Muito elegante, da mesma forma que um alçapão escondido sob o tapete.
+Esse tipo de problema pode ser sutil, pois o nome da tabela estrangeira local pode parecer correto enquanto o servidor estrangeiro subjacente aponta para outro lugar.
 
 ## 3. Problema
 

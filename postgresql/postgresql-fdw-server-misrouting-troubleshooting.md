@@ -23,7 +23,7 @@ A PostgreSQL environment used `postgres_fdw` to access tables from another Postg
 
 A foreign table was expected to retrieve data from one remote database, but investigation showed that the FDW server configuration was pointing to an incorrect host or service.
 
-This type of issue can be subtle because the local foreign table name may look correct while the underlying foreign server points somewhere else. Very elegant, in the same way a trapdoor under a carpet is elegant.
+This type of issue can be subtle because the local foreign table name may look correct while the underlying foreign server points somewhere else.
 
 ## 3. Problem
 
