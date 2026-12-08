@@ -47,7 +47,7 @@ O principal desafio era distinguir entre:
 - Um banco de dados incapaz de reutilizar o espaço do log de transações
 - Um alerta falso positivo causado apenas pelo tamanho do arquivo
 
-Nas operações com SQL Server, essa distinção é fundamental. Um arquivo de log grande nem sempre representa um incidente. A diversão começa quando o log não consegue reutilizar espaço, supondo que sua definição de diversão inclua chamadas de emergência durante a madrugada.
+Nas operações com SQL Server, essa distinção é fundamental. Um arquivo de log grande nem sempre representa um incidente.
 
 ## 4. Investigação
 

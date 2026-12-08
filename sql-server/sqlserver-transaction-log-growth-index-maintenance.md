@@ -47,7 +47,7 @@ The key problem was distinguishing between:
 - A database unable to reuse transaction log space
 - A false positive alert caused only by file size
 
-In SQL Server operations, this distinction is critical. A large log file is not always an incident. A log file that cannot reuse space is where the fun begins, assuming your definition of fun includes emergency calls at night.
+In SQL Server operations, this distinction is critical. A large log file is not always an incident.
 
 ## 4. Investigation
 
