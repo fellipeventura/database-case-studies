@@ -1,35 +1,42 @@
-# Arquivos temporários
-*.tmp
-*.temp
-*.bak
-*.old
-*.log
-
-# Saídas e coletas
-*.csv
-*.xlsx
-*.json
-*.out
-*.dump
-*.backup
-
-# Credenciais e configs locais
+# Environment and credentials
 .env
 .env.*
-*.key
+!.env.example
 *.pem
-*.crt
+*.key
 *.pfx
-*.kdbx
+*.p12
+*.pvk
+*.jks
 .pgpass
-pgpass
+pgpass.conf
+credentials.json
+secrets/
 
-# Arquivos locais
-*.local.*
-*_local.*
-.local/
+# Database backups and dumps
+*.bak
+*.trn
+*.mdf
+*.ndf
+*.ldf
+*.dump
+*.backup
+*.sql.gz
 
-# Sistema/Editor
+# Logs
+*.log
+logs/
+
+# Raw production evidence
+raw-data/
+private/
+*.raw.csv
+
+# Operating system
 .DS_Store
 Thumbs.db
+
+# Editors
 .vscode/
+.idea/
+*.swp
