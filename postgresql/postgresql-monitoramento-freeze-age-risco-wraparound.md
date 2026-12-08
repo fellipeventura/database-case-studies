@@ -23,8 +23,6 @@ Como os IDs são finitos, tuplas antigas precisam ser congeladas em algum moment
 
 Normalmente, o autovacuum executa esse processo automaticamente. Entretanto, tabelas grandes ou atividade insuficiente do autovacuum podem permitir que a idade do XID das relações cresça além do aceitável.
 
-Esse não é o tipo de problema que pede atenção educadamente. Ele espera, cresce em silêncio e depois ameaça o banco como um vilão com paciência admirável.
-
 ## 3. Problema
 
 Algumas tabelas foram identificadas com idade elevada de XID, próximas de limites perigosos de freeze.

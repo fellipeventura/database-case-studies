@@ -23,8 +23,6 @@ Because transaction IDs are finite, old tuples must eventually be frozen. If fre
 
 Autovacuum normally handles freezing automatically, but in some environments large tables or insufficient autovacuum activity can cause relation XID age to grow too much.
 
-This is not the kind of problem that politely asks for attention. It waits, grows silently, and then threatens the database like a villain with excellent patience.
-
 ## 3. Problem
 
 Some tables were identified with high XID age, close to dangerous freeze thresholds.
