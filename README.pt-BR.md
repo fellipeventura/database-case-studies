@@ -1,75 +1,70 @@
-# Database Administration Case Studies
+# Estudos de Caso em Administração de Bancos de Dados
 
 [English](README.md) | [Português (BR)](README.pt-BR.md)
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927)
-![Performance Tuning](https://img.shields.io/badge/Performance-Tuning-blue)
-![Database Reliability](https://img.shields.io/badge/Database-Reliability-green)
+![Otimização de desempenho](https://img.shields.io/badge/Performance-Tuning-blue)
+![Confiabilidade de bancos de dados](https://img.shields.io/badge/Database-Reliability-green)
 
-## Overview
+## Visão geral
 
-A technical portfolio of database administration case studies
-inspired by real-world production environments.
+Portfólio técnico de estudos de caso em administração de bancos de dados, inspirado em cenários reais de ambientes de produção.
 
-This repository focuses on technical investigation, root cause
-analysis, performance optimization, database migrations,
-operational reliability and evidence-based decision-making.
+Este repositório tem como foco a investigação técnica, a análise de causa raiz, a otimização de desempenho, a migração de bancos de dados, a confiabilidade operacional e a tomada de decisões baseada em evidências.
 
-## Areas of Expertise
+## Áreas de atuação
 
-- Database Administration
-- Performance Tuning
-- Backup and Recovery
-- Database Migrations and Upgrades
-- Monitoring and Troubleshooting
-- Database Maintenance
-- Capacity Management
-- Root Cause Analysis
+- Administração de bancos de dados
+- Otimização de desempenho
+- Backup e recuperação
+- Migrações e atualizações de bancos de dados
+- Monitoramento e diagnóstico de problemas
+- Manutenção de bancos de dados
+- Gestão de capacidade
+- Análise de causa raiz
 
-## PostgreSQL Case Studies
+## Estudos de caso em PostgreSQL
 
-| Case Study | English | Português |
+| Estudo de caso | Inglês | Português |
 |---|---|---|
-| Major Version Upgrade: 14 to 18 | [EN](postgresql/major-version-upgrade/README.md) | [PT-BR](postgresql/major-version-upgrade/README.pt-BR.md) |
-| Autovacuum Optimization | [EN](postgresql/autovacuum-optimization/README.md) | [PT-BR](postgresql/autovacuum-optimization/README.pt-BR.md) |
-| CPU Bottleneck Analysis | [EN](postgresql/cpu-bottleneck-analysis/README.md) | [PT-BR](postgresql/cpu-bottleneck-analysis/README.pt-BR.md) |
-| FDW Troubleshooting | [EN](postgresql/fdw-troubleshooting/README.md) | [PT-BR](postgresql/fdw-troubleshooting/README.pt-BR.md) |
-| Transaction ID Wraparound | [EN](postgresql/transaction-id-wraparound/README.md) | [PT-BR](postgresql/transaction-id-wraparound/README.pt-BR.md) |
+| Atualização de versão principal: 14 para 18 | [EN](postgresql/postgresql-14-to-18-pg-upgrade-successful-migration.md) | [PT-BR](postgresql/postgresql-14-para-18-migracao-pg-upgrade-bem-sucedida.md) |
+| Otimização do autovacuum | [EN](postgresql/autovacuum-tuning-multi-database-case-study.md) | [PT-BR](postgresql/postgresql-ajuste-autovacuum-multiplos-bancos.md) |
+| Análise de gargalo de CPU | [EN](postgresql/postgresql-cpu-bottleneck-update-query-tuning.md) | [PT-BR](postgresql/postgresql-gargalo-cpu-update-ajuste-consulta.md) |
+| Diagnóstico e resolução de problemas com FDW | [EN](postgresql/postgresql-fdw-server-misrouting-troubleshooting.md) | [PT-BR](postgresql/postgresql-fdw-correcao-direcionamento-servidor.md) |
+| Monitoramento do risco de wraparound de XIDs | [EN](postgresql/postgresql-freeze-age-wraparound-risk-monitoring.md) | [PT-BR](postgresql/postgresql-monitoramento-freeze-age-risco-wraparound.md) |
 
-## SQL Server Case Studies
+## Estudos de caso em SQL Server
 
-| Case Study | English | Português |
+| Estudo de caso | Inglês | Português |
 |---|---|---|
-| Full Backup Optimization | [EN](sql-server/full-backup-optimization/README.md) | [PT-BR](sql-server/full-backup-optimization/README.pt-BR.md) |
-| Transaction Log Growth | [EN](sql-server/transaction-log-growth/README.md) | [PT-BR](sql-server/transaction-log-growth/README.pt-BR.md) |
-| Query Store Regression Analysis | [EN](sql-server/query-store-regression/README.md) | [PT-BR](sql-server/query-store-regression/README.pt-BR.md) |
+| Otimização de backup FULL | [EN](sql-server/sqlserver-full-backup-multiple-files-optimization.md) | [PT-BR](sql-server/sqlserver-otimizacao-backup-full-multiplos-arquivos.md) |
+| Crescimento do log de transações | [EN](sql-server/sqlserver-transaction-log-growth-index-maintenance.md) | [PT-BR](sql-server/sqlserver-crescimento-log-transacoes-manutencao-indices.md) |
+| Análise de regressão de desempenho com Query Store | [EN](sql-server/sqlserver-query-store-regression-analysis.md) | [PT-BR](sql-server/sqlserver-query-store-analise-regressao.md) |
 
-## Methodology
+## Metodologia
 
-Each case study documents, when applicable:
+Cada estudo de caso documenta, quando aplicável:
 
-- Technical context and business impact
-- Investigation and diagnostic methodology
-- Root cause analysis
-- Proposed or implemented solution
-- Risk assessment and rollback strategy
-- Validation and measurable results
-- Lessons learned
+- Contexto técnico e impacto no negócio
+- Metodologia de investigação e diagnóstico
+- Análise de causa raiz
+- Solução proposta ou implementada
+- Avaliação de riscos e estratégia de rollback
+- Validação e resultados mensuráveis
+- Lições aprendidas
 
-## Security and Confidentiality
+## Segurança e confidencialidade
 
-Case studies are adapted and sanitized to protect confidential
-information from production environments.
+Os estudos de caso são adaptados e anonimizados para proteger informações confidenciais dos ambientes de produção.
 
-Credentials, internal infrastructure identifiers and sensitive
-business data must not be disclosed.
+Credenciais, identificadores de infraestrutura interna e dados sensíveis do negócio não devem ser divulgados.
 
-## Author
+## Autor
 
 **Fellipe Ventura**
 
-Database Administrator | PostgreSQL & SQL Server
+Administrador de Bancos de Dados | PostgreSQL e SQL Server
 
-[GitHub Profile](https://github.com/fellipeventura)
+[Perfil no GitHub](https://github.com/fellipeventura)
 
